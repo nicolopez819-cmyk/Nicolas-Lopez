@@ -1,0 +1,6 @@
+{
+  "name": "Balance Global",
+  "description": "Visualiza, planifica y confirma tus movimientos financieros futuros y reales con control absoluto y consejos de IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
